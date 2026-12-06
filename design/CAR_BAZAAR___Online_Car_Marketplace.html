@@ -1,0 +1,1037 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAR BAZAAR — Online Car Shopping Marketplace</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6231d4a8a718b79a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold': '#D4AF37',
+        'pure-white': '#FFFFFF',
+        'obsidian': '#0E0E10',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'light-primary': '#735C00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D4AF37',
+        'light-on-primary-container': '#554300',
+        'light-secondary': '#6D5D2F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7E1A6',
+        'light-on-secondary-container': '#736334',
+        'light-tertiary': '#415BA4',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FCF8FB',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FCF8FB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F5',
+        'light-surface-container': '#F0EDEF',
+        'light-surface-container-high': '#EAE7EA',
+        'light-surface-container-highest': '#E5E1E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#EDE1CA',
+        'light-on-surface-variant': '#4D4635',
+        'light-outline': '#7F7663',
+        'light-outline-variant': '#D0C5AF',
+        'dark-primary': '#F2CA50',
+        'dark-on-primary': '#3C2F00',
+        'dark-primary-container': '#D4AF37',
+        'dark-on-primary-container': '#3C2F00',
+        'dark-secondary': '#DAC58D',
+        'dark-on-secondary': '#3C2F05',
+        'dark-secondary-container': '#544519',
+        'dark-on-secondary-container': '#F7E1A6',
+        'dark-tertiary': '#BFCDFF',
+        'dark-on-tertiary': '#082B72',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#131315',
+        'dark-on-background': '#E5E1E4',
+        'dark-surface': '#131315',
+        'dark-surface-container-lowest': '#0E0E10',
+        'dark-surface-container-low': '#1B1B1D',
+        'dark-surface-container': '#1F1F21',
+        'dark-surface-container-high': '#2A2A2C',
+        'dark-surface-container-highest': '#353437',
+        'dark-on-surface': '#E5E1E4',
+        'dark-surface-variant': '#4D4635',
+        'dark-on-surface-variant': '#D0C5AF',
+        'dark-outline': '#99907C',
+        'dark-outline-variant': '#4D4635',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Red Hat Text"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-hover': '220ms',
+        'surface-enter': '260ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased min-h-screen flex flex-col pb-24">
+
+  <!-- Top Navigation Header -->
+  <header class="sticky top-0 z-40 bg-dark-surface-container-lowest border-b border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Primary Row: Logo, Search, Login, Wishlist, Cart -->
+      <div class="flex items-center justify-between gap-4 py-3">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-2.5 shrink-0">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-dark-primary text-dark-on-primary">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">directions_car</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-display text-title-lg text-pure-white tracking-tight" data-design-text-token="title-lg">CAR BAZAAR</span>
+            <span class="font-label text-label-sm text-dark-primary uppercase hidden sm:inline" data-design-text-token="label-sm">Direct Marketplace</span>
+          </div>
+        </a>
+
+        <!-- Desktop Search Bar -->
+        <form id="nav-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="hidden md:flex items-center flex-1 max-w-xl rounded bg-dark-surface-container border border-dark-outline-variant focus-within:border-dark-primary overflow-hidden transition-colors duration-state-change">
+          <input id="search-input-desktop" type="search" aria-label="Search CAR BAZAAR inventory" placeholder="Search Lamborghini, BMW M5, SUVs, Electric..." class="flex-1 bg-transparent border-none px-4 py-2 text-body-md text-pure-white placeholder-dark-outline focus:ring-0">
+          <button type="submit" aria-label="Submit search" class="px-4 py-2 bg-dark-primary text-dark-on-primary hover:bg-dark-primary-container transition-colors duration-state-change flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md">search</span>
+          </button>
+        </form>
+
+        <!-- Right Actions: Login, Wishlist, Cart, Mobile Menu -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <button id="btn-auth-open" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface font-label text-label-md hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span data-design-text-token="label-md">Login</span>
+          </button>
+
+          <button id="btn-wishlist-nav" type="button" aria-label="View saved wishlist" class="relative inline-flex items-center gap-1.5 px-3 py-2 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-dark-primary" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+            <span class="hidden lg:inline font-label text-label-md" data-design-text-token="label-md">Wishlist</span>
+            <span id="wishlist-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">0</span>
+            </span>
+          </button>
+
+          <button id="btn-cart-nav" type="button" aria-label="View booking cart" class="relative inline-flex items-center gap-1.5 px-3 py-2 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-dark-primary">shopping_cart</span>
+            <span class="hidden lg:inline font-label text-label-md" data-design-text-token="label-md">Cart</span>
+            <span id="cart-count-badge" role="status" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">0</span>
+            </span>
+          </button>
+
+          <button id="btn-mobile-menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Search Row -->
+      <div class="pb-3 md:hidden">
+        <form id="mobile-search-form" role="search" class="flex items-center w-full rounded bg-dark-surface-container border border-dark-outline-variant focus-within:border-dark-primary overflow-hidden">
+          <input id="search-input-mobile" type="search" aria-label="Search cars" placeholder="Search brand, model, or fuel..." class="flex-1 bg-transparent border-none px-3.5 py-2 text-body-md text-pure-white placeholder-dark-outline focus:ring-0">
+          <button type="submit" aria-label="Search" class="px-3.5 py-2 bg-dark-primary text-dark-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md">search</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Desktop Category Navigation Bar -->
+      <nav aria-label="Primary categories" class="hidden lg:flex items-center justify-between border-t border-dark-outline-variant py-2">
+        <ul class="flex items-center gap-6">
+          <li><a href="#catalog" class="nav-cat-link font-label text-label-md text-dark-primary border-b-2 border-dark-primary pb-1" data-filter="all" data-design-text-token="label-md">All Cars</a></li>
+          <li><a href="#catalog" class="nav-cat-link font-label text-label-md text-dark-on-surface-variant hover:text-pure-white pb-1 transition-colors" data-filter="Luxury" data-design-text-token="label-md">Luxury Cars</a></li>
+          <li><a href="#catalog" class="nav-cat-link font-label text-label-md text-dark-on-surface-variant hover:text-pure-white pb-1 transition-colors" data-filter="Sports" data-design-text-token="label-md">Sports Cars</a></li>
+          <li><a href="#catalog" class="nav-cat-link font-label text-label-md text-dark-on-surface-variant hover:text-pure-white pb-1 transition-colors" data-filter="Electric" data-design-text-token="label-md">Electric Cars</a></li>
+          <li><a href="#catalog" class="nav-cat-link font-label text-label-md text-dark-on-surface-variant hover:text-pure-white pb-1 transition-colors" data-filter="SUV" data-design-text-token="label-md">SUVs</a></li>
+          <li><button type="button" id="btn-nav-compare" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-primary pb-1 transition-colors flex items-center gap-1"><span data-design-text-token="label-md">Compare Cars</span><span id="compare-nav-count" class="font-mono text-label-sm text-dark-primary tabular-nums">(0)</span></button></li>
+        </ul>
+        <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Verified Pricing • Instant Booking</span>
+      </nav>
+
+      <!-- Mobile Collapsible Navigation Drawer -->
+      <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-dark-outline-variant py-3">
+        <div class="grid grid-cols-2 gap-2">
+          <a href="#catalog" class="nav-cat-link px-3 py-2 rounded bg-dark-surface-container text-label-md text-dark-primary" data-filter="all">All Cars</a>
+          <a href="#catalog" class="nav-cat-link px-3 py-2 rounded bg-dark-surface-container text-label-md text-dark-on-surface" data-filter="Luxury">Luxury Cars</a>
+          <a href="#catalog" class="nav-cat-link px-3 py-2 rounded bg-dark-surface-container text-label-md text-dark-on-surface" data-filter="Sports">Sports Cars</a>
+          <a href="#catalog" class="nav-cat-link px-3 py-2 rounded bg-dark-surface-container text-label-md text-dark-on-surface" data-filter="Electric">Electric Cars</a>
+          <a href="#catalog" class="nav-cat-link px-3 py-2 rounded bg-dark-surface-container text-label-md text-dark-on-surface" data-filter="SUV">SUVs</a>
+          <button type="button" id="btn-mobile-compare" class="px-3 py-2 rounded bg-dark-surface-container text-left text-label-md text-dark-on-surface">Compare Cars</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+
+    <!-- Compact Amazon-Style Showcase Strip -->
+    <section class="relative overflow-hidden bg-dark-surface-container-lowest border-b border-dark-outline-variant">
+      <div class="absolute inset-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDftdDLcm_IPuPpCYG0UdItU80gsY_xN31KLMBUnJb2RZLhfjQFsLN3V2hUWtmBiIZTtt57TF1U-WVx2LySoJHAoW60SziKmBx3ngu4Yqahpw4SnYmz4z3HYq5Mz1HQzGmMOc9UImHXX7AVvaxtlYYjSQr7LfKqnf4CtJlU7cWstx8itp9RsrFLS4FEfc4JActO8Q8mrd1QQ7kjjAuUdYh7w5WTy8is7DES37Rmhn-ycAlZ-Lxvx7mq62Xhyfeb" alt="CAR BAZAAR featured vehicles" class="w-full h-full object-cover object-center opacity-40" data-stitch-original-src="be3ec946765361a2===../../images/hero_luxury_showroom.jpg">
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/90 to-obsidian/60"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7 sm:py-9 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <h1 class="font-display text-headline-lg-mobile md:text-headline-lg text-pure-white" data-design-text-token="headline-lg">
+            CAR BAZAAR — Find Your Next Car
+          </h1>
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+            Compare prices, specs, and reserve online.
+          </p>
+        </div>
+        <a href="#catalog" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container transition-colors shrink-0">
+          <span data-design-text-token="label-lg">Browse All Cars</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Marketplace Catalog Section (Amazon-Style Grid + Filters) -->
+    <section id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <!-- Filter & Sort Toolbar -->
+      <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-4 flex flex-col gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <p id="catalog-count-label" class="font-label text-label-lg text-pure-white" data-design-text-token="label-lg">
+            12 Cars Available
+          </p>
+
+          <div class="flex flex-wrap items-center gap-2.5">
+            <select id="filter-brand" aria-label="Filter by Brand" class="rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-label text-label-md px-3 py-1.5 focus:border-dark-primary focus:ring-0">
+              <option value="all">Brand: All</option>
+              <option value="Lamborghini">Lamborghini</option>
+              <option value="Ferrari">Ferrari</option>
+              <option value="Porsche">Porsche</option>
+              <option value="Audi">Audi</option>
+              <option value="BMW">BMW</option>
+              <option value="Mercedes-Benz">Mercedes-Benz</option>
+              <option value="Range Rover">Range Rover</option>
+              <option value="Tesla">Tesla</option>
+              <option value="Toyota">Toyota</option>
+              <option value="Tata">Tata</option>
+              <option value="Mahindra">Mahindra</option>
+              <option value="Hyundai">Hyundai</option>
+            </select>
+
+            <select id="filter-price" aria-label="Filter by Price" class="rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-label text-label-md px-3 py-1.5 focus:border-dark-primary focus:ring-0">
+              <option value="all">Price: Any</option>
+              <option value="under-50">Under ₹50 Lakh</option>
+              <option value="50-200">₹50 Lakh – ₹2 Crore</option>
+              <option value="above-200">Above ₹2 Crore</option>
+            </select>
+
+            <select id="filter-fuel" aria-label="Filter by Fuel" class="rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-label text-label-md px-3 py-1.5 focus:border-dark-primary focus:ring-0">
+              <option value="all">Fuel: All</option>
+              <option value="Petrol">Petrol</option>
+              <option value="Diesel">Diesel</option>
+              <option value="Electric">Electric</option>
+              <option value="Hybrid">Hybrid</option>
+            </select>
+
+            <select id="filter-transmission" aria-label="Filter by Transmission" class="rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-label text-label-md px-3 py-1.5 focus:border-dark-primary focus:ring-0">
+              <option value="all">Transmission: All</option>
+              <option value="Automatic">Automatic</option>
+              <option value="DCT">DCT / Dual-Clutch</option>
+              <option value="Direct">Electric Direct</option>
+            </select>
+
+            <select id="sort-select" aria-label="Sort vehicles" class="rounded bg-dark-surface-container border border-dark-primary text-dark-primary font-label text-label-md px-3 py-1.5 focus:border-dark-primary focus:ring-0">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating-desc">Highest Rated</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="car-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 pt-8 items-stretch">
+        <!-- Cards rendered dynamically from structured inventory below for clean interactivity -->
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="empty-state" class="hidden py-16 text-center flex flex-col items-center gap-3">
+        <span class="material-symbols-outlined text-headline-lg text-dark-primary">search_off</span>
+        <h3 class="font-headline text-headline-md text-pure-white" data-design-text-token="headline-md">No matching vehicles found</h3>
+        <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Try clearing your search or selecting All Cars.</p>
+        <button id="btn-reset-filters" type="button" class="mt-2 px-5 py-2.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg">Reset Filters</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating Compare Bar (appears when >= 1 car selected for comparison) -->
+  <div id="compare-bar" class="hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[92%] max-w-3xl rounded-md bg-dark-surface-container-highest border border-dark-primary px-5 py-3.5 shadow-2xl">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="material-symbols-outlined text-dark-primary">compare_arrows</span>
+        <span id="compare-bar-text" class="font-label text-label-lg text-pure-white" data-design-text-token="label-lg">0 cars selected to compare</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="btn-open-compare-modal" type="button" class="px-4 py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-md hover:bg-dark-primary-container transition-colors">Compare Now</button>
+        <button id="btn-clear-compare" type="button" class="px-3 py-2 rounded border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-md hover:text-pure-white">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Car Details Modal -->
+  <div id="details-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-obsidian/80" role="dialog" aria-modal="true" aria-labelledby="modal-car-title">
+    <div class="w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-lg bg-dark-surface-container-low border border-dark-outline-variant">
+      <div class="sticky top-0 z-10 flex items-center justify-between px-6 py-4 bg-dark-surface-container-lowest border-b border-dark-outline-variant">
+        <div>
+          <span id="modal-car-brand" class="font-label text-label-sm text-dark-primary uppercase"></span>
+          <h3 id="modal-car-title" class="font-headline text-headline-md text-pure-white"></h3>
+        </div>
+        <button id="btn-close-details" type="button" aria-label="Close vehicle details" class="w-9 h-9 rounded-full bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-dark-on-surface hover:border-dark-primary">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+      <div class="p-6 flex flex-col gap-6">
+        <div class="aspect-video w-full rounded-md overflow-hidden bg-dark-surface-container-lowest border border-dark-outline-variant">
+          <img id="modal-car-image" src alt class="w-full h-full object-cover">
+        </div>
+        <div class="flex flex-wrap items-baseline justify-between gap-4 pb-4 border-b border-dark-outline-variant">
+          <div class="flex items-baseline gap-3">
+            <span id="modal-car-price" class="font-title text-headline-md text-dark-primary tabular-nums"></span>
+            <span id="modal-car-original" class="font-body text-body-md text-dark-outline line-through tabular-nums"></span>
+            <span id="modal-car-discount" class="px-2.5 py-0.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm tabular-nums"></span>
+          </div>
+          <div id="modal-car-rating" class="font-body text-body-md text-dark-on-surface-variant"></div>
+        </div>
+        <div id="modal-car-specs" class="grid grid-cols-2 sm:grid-cols-3 gap-4"></div>
+        <p id="modal-car-desc" class="font-body text-body-md text-dark-on-surface-variant leading-relaxed"></p>
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <button id="modal-book-btn" type="button" class="flex-1 py-3 px-6 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container transition-colors">Book Private Test Drive</button>
+          <button id="modal-wishlist-btn" type="button" class="py-3 px-5 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface font-label text-label-lg hover:border-dark-primary transition-colors">Save to Wishlist</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compare Modal -->
+  <div id="compare-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-obsidian/80" role="dialog" aria-modal="true" aria-label="Compare Vehicles">
+    <div class="w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-lg bg-dark-surface-container-low border border-dark-outline-variant">
+      <div class="flex items-center justify-between px-6 py-4 bg-dark-surface-container-lowest border-b border-dark-outline-variant">
+        <h3 class="font-headline text-headline-md text-pure-white">Side-by-Side Comparison</h3>
+        <button id="btn-close-compare" type="button" aria-label="Close comparison" class="w-9 h-9 rounded-full bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-dark-on-surface hover:border-dark-primary">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+      <div id="compare-modal-body" class="p-6 overflow-x-auto"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark-surface-container-lowest border-t border-dark-outline-variant mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="flex flex-col gap-1">
+        <span class="font-display text-title-lg text-pure-white" data-design-text-token="title-lg">CAR BAZAAR</span>
+        <p class="font-body text-body-sm text-dark-on-surface-variant text-balance" data-design-text-token="body-sm">
+          Online Car Marketplace — Luxury, Sports, Electric &amp; SUVs.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 font-label text-label-md text-dark-on-surface-variant">
+        <a href="#top" class="hover:text-dark-primary transition-colors">Home</a>
+        <a href="#catalog" class="hover:text-dark-primary transition-colors">All Cars</a>
+        <a href="#catalog" class="hover:text-dark-primary transition-colors">Compare</a>
+        <span class="text-dark-outline">© 2026 CAR BAZAAR</span>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="38430dfedbe2c8de===../../images/car_lamborghini_huracan.jpg|||d7d14884d013fd7a===../../images/car_bmw_m5.jpg|||687cbb60278a5d86===../../images/car_mercedes_s_class.jpg|||50c87ad6270395d4===../../images/car_audi_rs7.jpg|||484792e56bc33567===../../images/car_porsche_911.jpg|||cfcdb7f495f47139===../../images/car_range_rover_sport.jpg|||1f47aa3325035679===../../images/car_toyota_fortuner.jpg|||441575c7640d373e===../../images/car_mahindra_thar_roxx.jpg|||17ab7d521b3c3a8e===../../images/car_tata_harrier.jpg|||1484abe57656e706===../../images/car_hyundai_creta.jpg|||bd7b6984f48ce717===../../images/car_tesla_model_y.jpg|||6ec50d59d30c581c===../../images/car_ferrari_296_gtb.jpg">
+    const CARS = [
+      {
+        id: 'huracan',
+        detailUrl: '../cars-lamborghini-huracan/LamborghiniHuracan.html',
+        brand: 'Lamborghini',
+        model: 'Huracan',
+        category: 'Sports',
+        price: '₹4.00 Crore',
+        priceVal: 400,
+        originalPrice: '₹4.25 Crore',
+        discount: '6% OFF',
+        rating: 4.9,
+        reviews: 128,
+        engine: '5.2L V10 Naturally Aspirated',
+        fuel: 'Petrol',
+        transmission: '7-Speed Dual-Clutch',
+        mileage: '7.2 km/l',
+        seating: '2 Seater',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrD9K8Nausus8tH8VVfZYO9Hd1R-W94PaVgF-aHsuwnLGlV7b1I9cpLzXFyZPSfJWp9cbvAkbLK89OutmXjKiOnqVcTo6vMIzr5VK265cin_olOGUQvQBc96d6_sLTu8qfbJkx7DXXOY4gVG6EUU6KmgTrkJoxzUP0n7BjqXmhLXeYPsgWI2rb1NZO9_5ycFzcIHJrKSLiJhw05d2JZPu8NvhQuNgJMWl6xvnz7oyDf9JUtdFNms4Cr1nPx8GUS7CwKT-A',
+        desc: 'Mid-mounted V10 Italian supercar delivering razor-sharp aerodynamics, carbon-ceramic braking, and visceral 640 PS performance.'
+      },
+      {
+        id: 'bmw-m5',
+        detailUrl: '../cars-bmw-m5/BMWM5.html',
+        brand: 'BMW',
+        model: 'M5',
+        category: 'Luxury',
+        price: '₹2.01 Crore',
+        priceVal: 201,
+        originalPrice: '₹2.18 Crore',
+        discount: '8% OFF',
+        rating: 4.8,
+        reviews: 214,
+        engine: '4.4L TwinPower Turbo V8',
+        fuel: 'Petrol / Hybrid',
+        transmission: '8-Speed M Steptronic',
+        mileage: '9.8 km/l',
+        seating: '5 Seater',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBBLDMBdi-d5TLeD6nL7OpTQgtxvcGOf5w07Jd3kXHLa9HIrlystK6WuZIk4Mu-eFJOO_vkOBRUvASk4iYpMcgNZa0kpvR519L32EYeBj3ySoshCZw2V_yHRphdvr73DABhOBh9mXsjPh1JLIZKKdf0w9I6lyL-Pffv_GPg2pjX9q93AIJ3Y0Yjy9lSefNDWhm3mdszgpJAc0vfWyern4VRhmyd1yCMmxyibyQ-WhZdQeUHqg',
+        desc: 'Executive super-sedan combining M xDrive all-wheel traction with bespoke Merino leather comfort and effortless Autobahn pace.'
+      },
+      {
+        id: 'mercedes-s-class',
+        detailUrl: '../cars-mercedes-s-class/MercedesBenzSClass.html',
+        brand: 'Mercedes-Benz',
+        model: 'S-Class',
+        category: 'Luxury',
+        price: '₹1.80 Crore',
+        priceVal: 180,
+        originalPrice: '₹1.95 Crore',
+        discount: '8% OFF',
+        rating: 4.9,
+        reviews: 342,
+        engine: '3.0L Inline-6 Turbo Mild-Hybrid',
+        fuel: 'Petrol',
+        transmission: '9G-TRONIC Automatic',
+        mileage: '12.6 km/l',
+        seating: '5 Seater',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBIOUizCEpSZZYc_mFCq3hzcZ88ld_UruegY-wLVBzaN0OSi-_9KFWBTyOYm7JrZW8DLGLxvTmzjmWcvPfjhNFNXtoVR9fJuwDXJNNi3COmi0mmRhy6zY6g5XL_th62xllPSIDv9GdGIqLg47kU-E9ZuqnPnYhaECVVXAIpQbrCBu0yNszxGEVX933BUsWD_TjAtTPu3FJvf_yIP3gWrJFS_lNDK-m5S3bZNv8r0xJt_-cTR4Rigc-KsESDHvXHfg',
+        desc: 'The benchmark for chauffeur-driven prestige with executive rear lounge seating, Burmester 4D audio, and air-spring composure.'
+      },
+      {
+        id: 'audi-rs7',
+        detailUrl: '../cars-audi-rs7/AudiRS7.html',
+        brand: 'Audi',
+        model: 'RS7',
+        category: 'Sports',
+        price: '₹2.24 Crore',
+        priceVal: 224,
+        originalPrice: '₹2.40 Crore',
+        discount: '7% OFF',
+        rating: 4.8,
+        reviews: 165,
+        engine: '4.0L TFSI Twin-Turbo V8',
+        fuel: 'Petrol',
+        transmission: '8-Speed Tiptronic',
+        mileage: '8.9 km/l',
+        seating: '4 Seater',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrA0L-7h4eFLM73694W_VDifTBoTAJqsqechn2_JKrw1IlQIb2tkGF625J2aP1W-6gb06VQ9L2CcFELHIo57ROc_OADhECYePKVfgAOy7L9Rc5DfIKQC-05iK1qQ_mxq7Np6lHIkijaw8IRMSrTBM_7lgxmhwbPgcoBbu_kJOAzfc_OJ_OjxWmmppY5omKgDG3CVkXUIRpAye1iXdUzQ-O5cjWpMZzOwSJk2U6BeWEp_oeYALgCdiQ',
+        desc: 'Sculpted five-door Sportback pairing Quattro all-wheel grip with 600 PS V8 authority and Matrix LED laser headlamps.'
+      },
+      {
+        id: 'porsche-911',
+        detailUrl: '../cars-porsche-911/Porsche911.html',
+        brand: 'Porsche',
+        model: '911',
+        category: 'Sports',
+        price: '₹2.00 Crore',
+        priceVal: 200,
+        originalPrice: '₹2.15 Crore',
+        discount: '7% OFF',
+        rating: 5.0,
+        reviews: 289,
+        engine: '3.0L Twin-Turbo Flat-6',
+        fuel: 'Petrol',
+        transmission: '8-Speed PDK',
+        mileage: '9.5 km/l',
+        seating: '4 Seater',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAjz4TlAHFViBdBNS5bP0dJcLmytVHS3tOb7rMkBbIXzAaJqgemXWcGKF7WvB9ZIpZ7Mnomw9H0J6BAhQIxXwfEU1fuAfdbX9vjWxKA4qMSD8A-KQYXtXjeWGHxsz2XVJor4lH0XIyn1jSy1jt3PMaMWZ-UU9JtNgGmCkQPZr5XKiqHLh5AKVdR_1mpd_bDH7KK9wSwMNS6E6AkTtM6TtXrmoQUEKxT749h9dkuQSmZY0EgSS-2oRinVBA',
+        desc: 'Timeless rear-engine sports icon engineered for daily drivability and surgical track precision with lightning-fast PDK shifts.'
+      },
+      {
+        id: 'range-rover-sport',
+        detailUrl: '../cars-range-rover-sport/RangeRoverSport.html',
+        brand: 'Range Rover',
+        model: 'Sport',
+        category: 'SUV',
+        price: '₹1.45 Crore',
+        priceVal: 145,
+        originalPrice: '₹1.58 Crore',
+        discount: '8% OFF',
+        rating: 4.7,
+        reviews: 198,
+        engine: '3.0L Ingenium Inline-6',
+        fuel: 'Diesel',
+        transmission: '8-Speed Automatic AWD',
+        mileage: '13.1 km/l',
+        seating: '5 Seater',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDV7zOpKl6BdiaVwSlLRAv_JsISwQrhEwIZhn-GPoVhBqSwUSNea90rrLjTuVJwxW8Ikl4NQtjms-GdcIsl02k4vv8LMiomULR_9VYyS88HNu4fl2-JEDWG5tER-29N_vS4HOi7F7cUFGViSeF5zoFQs7O1lhNA9HRojQAwUJ44GsTvsk2UinG-pRtXTTAKk8P8HnfhSx_56FermfyWOnyv5KDJA9TvQR2dMJjxpMUOR6YVj1ZKDXt_OgNferQBgQ',
+        desc: 'Commanding luxury SUV blending minimalist British craftsmanship with Terrain Response 2 capability and dynamic air suspension.'
+      },
+      {
+        id: 'toyota-fortuner',
+        detailUrl: '../cars-toyota-fortuner/ToyotaFortuner.html',
+        brand: 'Toyota',
+        model: 'Fortuner',
+        category: 'SUV',
+        price: '₹33.65 Lakh',
+        priceVal: 33.65,
+        originalPrice: '₹35.50 Lakh',
+        discount: '5% OFF',
+        rating: 4.7,
+        reviews: 1420,
+        engine: '2.8L Turbo Diesel',
+        fuel: 'Diesel',
+        transmission: '6-Speed Automatic 4x4',
+        mileage: '14.2 km/l',
+        seating: '7 Seater',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCQKSswyM6VBrtwO6g9QRyliReC-UslOeIftchr8V4Fda_7WveZbYOvGi19O5U6CxukBVdxsq-IXTyUQGj1iFGf5-bkIPXykcq82HOdmGzaiHm5yskoZh9i3abQejOdZvN86zAuygEGy0rKHkq1Cl-O_qIaz59F9UHEIYytzZc6y2tVPVJV7K7u13WAyM4iOl2aRwhc6rznhi6ioTuTfNxRzYqAkpQopiXbpbrG5kZggSZHZjU3j6C8EnColJY',
+        desc: 'India’s trusted full-size 7-seater SUV renowned for bulletproof reliability, high ground clearance, and commanding road presence.'
+      },
+      {
+        id: 'mahindra-thar-roxx',
+        detailUrl: '../cars-mahindra-thar-roxx/MahindraTharRoxx.html',
+        brand: 'Mahindra',
+        model: 'Thar Roxx',
+        category: 'SUV',
+        price: '₹12.25 Lakh',
+        priceVal: 12.25,
+        originalPrice: '₹12.99 Lakh',
+        discount: '6% OFF',
+        rating: 4.6,
+        reviews: 890,
+        engine: '2.2L mHawk Diesel',
+        fuel: 'Diesel',
+        transmission: '6-Speed Automatic 4WD',
+        mileage: '15.2 km/l',
+        seating: '5 Seater',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBe-bF70SNhYdxawHMNLY0gLjRlq2jyts70MKNSBAn8-A_m0FanzRNzabPf_iZ7ThxYgholZB7PdtOECjuRvynw_etb-QMBOraanDUAVea9QmuVYDlX7flOo2Cund0_JnFw55Y2m_u_N1O5WQCIoaFFm6szLeimDLAamyt9ktHuTtdLyEZcVfTDFWKjSESMOMEI8XQFtSZJEzNZxHYGlj4wHo4bgQ4FzxR5R3VuEa9oFCxSbQFrBDoyB_sKBoZuTomT',
+        desc: 'Five-door off-road icon upgraded with panoramic sunroof, ventilated seats, and crawl-ready 4XPLOR terrain hardware.'
+      },
+      {
+        id: 'tata-harrier',
+        detailUrl: '../cars-tata-harrier/TataHarrier.html',
+        brand: 'Tata',
+        model: 'Harrier',
+        category: 'SUV',
+        price: '₹14.00 Lakh',
+        priceVal: 14.00,
+        originalPrice: '₹15.10 Lakh',
+        discount: '7% OFF',
+        rating: 4.6,
+        reviews: 1150,
+        engine: '2.0L Kryotec Turbo Diesel',
+        fuel: 'Diesel',
+        transmission: '6-Speed Automatic',
+        mileage: '16.8 km/l',
+        seating: '5 Seater',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrC9O0I7RUHTpCOawfC5vEuN2-qD1ZFfptGhTJqlyTsvc6tGivESXSLNdymC5zODq_DJAFCCuymO8VLT71MEy_yTSYF5DdDYCZ_KN90ZeTw8IaQjn2MvDkBwQ2Q6jI_7BFjitz4k4qmYqtkmyJ-sJpgpCobwsXTj_P717WUsy3TquHzohTIHBCojyZJv0ZEram0otpAC9OQlhWutDGvSZ6iPmjG8_K_Sae0qLknUBjFRlE_RRuNHm3e7f0KF',
+        desc: '5-star Bharat NCAP safety-rated SUV built on Land Rover-derived OMEGARC architecture with ADAS Level 2 intelligence.'
+      },
+      {
+        id: 'hyundai-creta',
+        detailUrl: '../cars-hyundai-creta/HyundaiCreta.html',
+        brand: 'Hyundai',
+        model: 'Creta',
+        category: 'SUV',
+        price: '₹11.00 Lakh',
+        priceVal: 11.00,
+        originalPrice: '₹11.85 Lakh',
+        discount: '7% OFF',
+        rating: 4.7,
+        reviews: 2340,
+        engine: '1.5L Turbo GDi Petrol',
+        fuel: 'Petrol',
+        transmission: '7-Speed DCT',
+        mileage: '18.4 km/l',
+        seating: '5 Seater',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBz-ZkxfvnxV9lTcpf2ZJOFWkHiB5CaqaYS_J0z_OdRKLYX022OjYfwE1XVX5WDIU5HKYBr5ycvwg6vDqrhT1RovPtR-mRGGtlE0Hzfinv12tac2P8j2ukXtSrHsxl2BdavigLkRBpIlgNFvXw--FlUI9anZhrjsD_FRrVcdGVH8bFMdDBa4fYFNpbn06SnI8SYAjzOlmkmjCw9xlrDg2UlofjkoGG1jViPEPMctV0HWIxdclqbC6SvByoQ',
+        desc: 'Urban crossover leader featuring dual 10.25-inch panoramic displays, Bose 8-speaker audio, and effortless city maneuverability.'
+      },
+      {
+        id: 'tesla-model-y',
+        detailUrl: '../cars-tesla-model-y/TeslaModelY.html',
+        brand: 'Tesla',
+        model: 'Model Y',
+        category: 'Electric',
+        price: '₹60.00 Lakh',
+        priceVal: 60.00,
+        originalPrice: '₹64.00 Lakh',
+        discount: '6% OFF',
+        rating: 4.8,
+        reviews: 512,
+        engine: 'Dual-Motor AWD Electric',
+        fuel: 'Electric',
+        transmission: 'Single-Speed Direct',
+        mileage: '531 km / charge',
+        seating: '5 Seater',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDeVd0KjgIWvGLc6t-lxkYr8zbjTR6HAqGMZ2aXDnrLOcZFcWioW-TOkVLa7-2UusIqXmo0hqMx4XcK2sqma_aSpm2p0a7508gkPAxD5MLf_eAc4i-YCqXxJIeIYd3tqjsFZLeZiBLPpx71YFI4EX7fdPolKZd6rou_3wwW6bCSJq1BiuHTPaQEjIYFA2_k0wOoo2UPdZ34w2pRDgXh61Hmx6antlHuFFy03tj2WZwj_hmyBV2s-Ks-T3ym',
+        desc: 'All-electric crossover SUV offering instant dual-motor acceleration, expansive glass roof, and over-the-air Autopilot intelligence.'
+      },
+      {
+        id: 'ferrari-296-gtb',
+        detailUrl: '../cars-ferrari-296-gtb/Ferrari296GTB.html',
+        brand: 'Ferrari',
+        model: '296 GTB',
+        category: 'Sports',
+        price: '₹5.40 Crore',
+        priceVal: 540,
+        originalPrice: '₹5.75 Crore',
+        discount: '6% OFF',
+        rating: 5.0,
+        reviews: 76,
+        engine: '3.0L Twin-Turbo V6 Plug-in Hybrid',
+        fuel: 'Hybrid / Petrol',
+        transmission: '8-Speed F1 DCT',
+        mileage: '10.4 km/l',
+        seating: '2 Seater',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCxWf3jF_qMejT1K6sIghDmc_xVQoT4ugDYJ32JoVjg8_OW04HkWE0o6LOUFLOvW9b4kjzwe_kwXwBQz6Lwse_JdS_HjPb39y1e1JHEM5Iuf8MC_FTQk8f_xJIr81350Bi8cmklHQIx5V7GwCwkxFIpjWLqqatQS81ciESYnnyyke-lR1rMAjkw7CK-0zJDHgsNlPm0li4I5XZ1j6A7RIEJWJS0D7KyU_rKUMLhbjjliCB8crvH1HVY92TDBfM6',
+        desc: 'Maranello’s 830 CV plug-in hybrid berlinetta redefining mid-rear sports car agility with unmistakable Ferrari V6 crescendo.'
+      }
+    ];
+
+    const state = {
+      filter: 'all',
+      brand: 'all',
+      price: 'all',
+      fuel: 'all',
+      transmission: 'all',
+      search: '',
+      sort: 'featured',
+      wishlistOnly: false,
+      wishlist: new Set(),
+      cart: new Set(),
+      compare: new Set()
+    };
+
+    const gridEl = document.getElementById('car-grid');
+    const emptyEl = document.getElementById('empty-state');
+    const countLabelEl = document.getElementById('catalog-count-label');
+    const wishlistBadgeEl = document.getElementById('wishlist-count-badge');
+    const cartBadgeEl = document.getElementById('cart-count-badge');
+    const compareBarEl = document.getElementById('compare-bar');
+    const compareBarTextEl = document.getElementById('compare-bar-text');
+    const compareNavCountEl = document.getElementById('compare-nav-count');
+
+    function renderStars(rating) {
+      const full = Math.floor(rating);
+      let html = '';
+      for (let i = 0; i < 5; i++) {
+        const filled = i < full ? "style=\"font-variation-settings: 'FILL' 1;\"" : '';
+        html += `<span class="material-symbols-outlined text-body-md text-dark-primary" ${filled}>star</span>`;
+      }
+      return html;
+    }
+
+    function getFilteredCars() {
+      let list = CARS.filter(car => {
+        if (state.wishlistOnly && !state.wishlist.has(car.id)) return false;
+        if (state.filter !== 'all' && car.category !== state.filter) return false;
+        if (state.brand !== 'all' && car.brand !== state.brand) return false;
+        if (state.price === 'under-50' && car.priceVal >= 50) return false;
+        if (state.price === '50-200' && (car.priceVal < 50 || car.priceVal > 200)) return false;
+        if (state.price === 'above-200' && car.priceVal <= 200) return false;
+        if (state.fuel !== 'all' && !car.fuel.toLowerCase().includes(state.fuel.toLowerCase())) return false;
+        if (state.transmission !== 'all') {
+          const t = car.transmission.toLowerCase();
+          if (state.transmission === 'DCT' && !t.includes('dct') && !t.includes('dual-clutch') && !t.includes('pdk')) return false;
+          if (state.transmission === 'Direct' && !t.includes('direct')) return false;
+          if (state.transmission === 'Automatic' && !t.includes('automatic') && !t.includes('steptronic') && !t.includes('tiptronic')) return false;
+        }
+        if (state.search.trim()) {
+          const q = state.search.toLowerCase();
+          const hay = `${car.brand} ${car.model} ${car.category} ${car.fuel} ${car.engine}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      if (state.sort === 'price-desc') list = [...list].sort((a, b) => b.priceVal - a.priceVal);
+      if (state.sort === 'price-asc') list = [...list].sort((a, b) => a.priceVal - b.priceVal);
+      if (state.sort === 'rating-desc') list = [...list].sort((a, b) => b.rating - a.rating);
+      return list;
+    }
+
+    function renderGrid() {
+      const cars = getFilteredCars();
+      countLabelEl.textContent = state.wishlistOnly
+        ? `Showing ${cars.length} saved vehicle${cars.length === 1 ? '' : 's'} in your Wishlist`
+        : `Showing ${cars.length} certified vehicle${cars.length === 1 ? '' : 's'} ready for immediate reservation`;
+
+      if (cars.length === 0) {
+        gridEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+      emptyEl.classList.add('hidden');
+
+      gridEl.innerHTML = cars.map(car => {
+        const isWish = state.wishlist.has(car.id);
+        const isComp = state.compare.has(car.id);
+        return `
+          <article
+            data-component-id="card-action"
+            data-component-type="card"
+            data-component-variant="action"
+            class="h-full rounded-md bg-dark-surface-container-low border border-dark-outline-variant overflow-hidden flex flex-col hover:border-dark-primary transition-colors duration-card-hover ease-card-hover group"
+          >
+            <!-- Large Car Image on Top -->
+            <div class="relative aspect-[16/10] w-full bg-dark-surface-container-lowest overflow-hidden">
+              <a href="${car.detailUrl}" class="block w-full h-full">
+                <img
+                  src="${car.image}"
+                  alt="${car.brand} ${car.model}"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-hover ease-card-hover"
+                />
+              </a>
+              <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-obsidian/85 border border-dark-outline-variant font-label text-label-sm text-pure-white">
+                ${car.category}
+              </span>
+              <button
+                type="button"
+                onclick="toggleCompare('${car.id}')"
+                class="absolute top-3 right-3 px-2.5 py-1 rounded-full ${isComp ? 'bg-dark-primary text-dark-on-primary' : 'bg-obsidian/85 text-dark-on-surface border border-dark-outline-variant hover:border-dark-primary'} font-label text-label-sm transition-colors"
+              >
+                ${isComp ? '✓ Comparing' : '+ Compare'}
+              </button>
+            </div>
+
+            <!-- Card Body: Price DIRECTLY BELOW IMAGE, then Brand/Model, Rating, Specs -->
+            <div class="p-4 sm:p-5 flex flex-col gap-3 flex-1">
+              <!-- Price Directly Below Image -->
+              <div class="flex items-baseline flex-wrap gap-2">
+                <span class="font-title text-title-lg text-dark-primary tabular-nums" data-design-text-token="title-lg">${car.price}</span>
+                <span class="font-body text-body-sm text-dark-outline line-through tabular-nums" data-design-text-token="body-sm">${car.originalPrice}</span>
+                <span class="px-2 py-0.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">${car.discount}</span>
+              </div>
+
+              <!-- Company & Car Model Name -->
+              <header>
+                <span class="font-label text-label-sm text-dark-on-surface-variant uppercase" data-design-text-token="label-sm">${car.brand}</span>
+                <h3 class="font-headline text-title-lg text-pure-white" data-design-text-token="title-lg">
+                  <a href="${car.detailUrl}" class="hover:text-dark-primary transition-colors">${car.brand} ${car.model}</a>
+                </h3>
+              </header>
+
+              <!-- Star Rating & Customer Reviews -->
+              <div class="flex items-center gap-1.5">
+                <div class="flex items-center" aria-label="${car.rating} out of 5 stars">${renderStars(car.rating)}</div>
+                <span class="font-label text-label-md text-pure-white tabular-nums" data-design-text-token="label-md">${car.rating.toFixed(1)}</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">(${car.reviews.toLocaleString()} reviews)</span>
+              </div>
+
+              <!-- 5 Key Specifications -->
+              <dl class="grid grid-cols-2 gap-x-3 gap-y-2 pt-3 border-t border-dark-outline-variant text-body-sm">
+                <div class="col-span-2 flex items-center gap-1.5 text-dark-on-surface">
+                  <span class="material-symbols-outlined text-body-md text-dark-primary">engineering</span>
+                  <dt class="sr-only">Engine</dt>
+                  <dd class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">${car.engine}</dd>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-body-md text-dark-on-surface-variant">local_gas_station</span>
+                  <dt class="sr-only">Fuel Type</dt>
+                  <dd class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">${car.fuel}</dd>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-body-md text-dark-on-surface-variant">settings</span>
+                  <dt class="sr-only">Transmission</dt>
+                  <dd class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">${car.transmission}</dd>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-body-md text-dark-on-surface-variant">speed</span>
+                  <dt class="sr-only">Mileage</dt>
+                  <dd class="font-mono text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">${car.mileage}</dd>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-body-md text-dark-on-surface-variant">airline_seat_recline_normal</span>
+                  <dt class="sr-only">Seating</dt>
+                  <dd class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">${car.seating}</dd>
+                </div>
+              </dl>
+            </div>
+
+            <!-- Action Buttons -->
+            <footer class="px-4 sm:px-5 pb-4 sm:pb-5 pt-1 flex items-center gap-2">
+              <a
+                href="${car.detailUrl}"
+                data-component-id="button-primary"
+                data-component-type="button"
+                data-component-variant="primary"
+                class="flex-1 py-2.5 px-4 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container transition-colors duration-state-change text-center"
+              >
+                <span data-design-text-token="label-lg">View Details</span>
+              </a>
+              <button
+                type="button"
+                onclick="toggleWishlist('${car.id}')"
+                aria-label="${isWish ? 'Remove from Wishlist' : 'Add to Wishlist'}"
+                class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3.5 rounded border ${isWish ? 'border-dark-primary bg-dark-secondary-container text-dark-primary' : 'border-dark-outline-variant bg-dark-surface-container text-dark-on-surface hover:border-dark-primary hover:text-dark-primary'} font-label text-label-md transition-colors duration-state-change"
+              >
+                <span class="material-symbols-outlined text-title-md" ${isWish ? "style=\"font-variation-settings: 'FILL' 1;\"" : ''}>favorite</span>
+                <span class="sr-only sm:not-sr-only" data-design-text-token="label-md">${isWish ? 'Saved' : 'Wishlist'}</span>
+              </button>
+            </footer>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function updateCounters() {
+      wishlistBadgeEl.innerHTML = `<span data-design-text-token="label-sm">${state.wishlist.size}</span>`;
+      compareNavCountEl.textContent = `(${state.compare.size})`;
+      if (state.compare.size > 0) {
+        compareBarEl.classList.remove('hidden');
+        compareBarTextEl.textContent = `${state.compare.size} car${state.compare.size === 1 ? '' : 's'} selected to compare`;
+      } else {
+        compareBarEl.classList.add('hidden');
+      }
+    }
+
+    window.toggleWishlist = function(id) {
+      if (state.wishlist.has(id)) state.wishlist.delete(id);
+      else state.wishlist.add(id);
+      updateCounters();
+      renderGrid();
+    };
+
+    window.toggleCompare = function(id) {
+      if (state.compare.has(id)) {
+        state.compare.delete(id);
+      } else {
+        if (state.compare.size >= 3) {
+          state.compare.delete(state.compare.values().next().value);
+        }
+        state.compare.add(id);
+      }
+      updateCounters();
+      renderGrid();
+    };
+
+    window.openDetails = function(id) {
+      const car = CARS.find(c => c.id === id);
+      if (!car) return;
+      document.getElementById('modal-car-brand').textContent = `${car.brand} • ${car.category}`;
+      document.getElementById('modal-car-title').textContent = `${car.brand} ${car.model}`;
+      document.getElementById('modal-car-image').src = car.image;
+      document.getElementById('modal-car-image').alt = `${car.brand} ${car.model}`;
+      document.getElementById('modal-car-price').textContent = car.price;
+      document.getElementById('modal-car-original').textContent = car.originalPrice;
+      document.getElementById('modal-car-discount').textContent = car.discount;
+      document.getElementById('modal-car-rating').textContent = `★ ${car.rating.toFixed(1)} (${car.reviews} verified reviews)`;
+      document.getElementById('modal-car-desc').textContent = car.desc;
+      document.getElementById('modal-car-specs').innerHTML = [
+        ['Engine', car.engine],
+        ['Fuel Type', car.fuel],
+        ['Transmission', car.transmission],
+        ['Mileage', car.mileage],
+        ['Seating', car.seating],
+        ['Warranty', '3 Years / Unlimited km']
+      ].map(([k, v]) => `
+        <div class="p-3 rounded bg-dark-surface-container border border-dark-outline-variant">
+          <div class="font-label text-label-sm text-dark-on-surface-variant uppercase">${k}</div>
+          <div class="font-title text-body-md text-pure-white mt-0.5">${v}</div>
+        </div>
+      `).join('');
+
+      const wishBtn = document.getElementById('modal-wishlist-btn');
+      wishBtn.textContent = state.wishlist.has(car.id) ? 'Saved in Wishlist' : 'Save to Wishlist';
+      wishBtn.onclick = () => {
+        window.toggleWishlist(car.id);
+        wishBtn.textContent = state.wishlist.has(car.id) ? 'Saved in Wishlist' : 'Save to Wishlist';
+      };
+
+      document.getElementById('details-modal').classList.remove('hidden');
+    };
+
+    document.getElementById('btn-close-details').onclick = () => {
+      document.getElementById('details-modal').classList.add('hidden');
+    };
+
+    // Filter chips & nav links
+    function setCategoryFilter(filterVal) {
+      state.filter = filterVal;
+      state.wishlistOnly = false;
+      document.querySelectorAll('.filter-chip').forEach(btn => {
+        const active = btn.dataset.filter === filterVal;
+        btn.className = active
+          ? 'filter-chip px-3.5 py-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-md transition-colors'
+          : 'filter-chip px-3.5 py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-label text-label-md hover:border-dark-primary transition-colors';
+      });
+      renderGrid();
+    }
+
+    document.querySelectorAll('.filter-chip, .nav-cat-link').forEach(el => {
+      el.addEventListener('click', () => {
+        if (el.dataset.filter) setCategoryFilter(el.dataset.filter);
+        document.getElementById('mobile-nav-drawer').classList.add('hidden');
+      });
+    });
+
+    // Search handlers
+    const desktopSearch = document.getElementById('search-input-desktop');
+    const mobileSearch = document.getElementById('search-input-mobile');
+    [desktopSearch, mobileSearch].forEach(input => {
+      input.addEventListener('input', e => {
+        state.search = e.target.value;
+        if (desktopSearch !== input) desktopSearch.value = state.search;
+        if (mobileSearch !== input) mobileSearch.value = state.search;
+        renderGrid();
+      });
+    });
+    document.getElementById('nav-search-form').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+    });
+    document.getElementById('mobile-search-form').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.getElementById('sort-select').addEventListener('change', e => {
+      state.sort = e.target.value;
+      renderGrid();
+    });
+
+    ['brand', 'price', 'fuel', 'transmission'].forEach(key => {
+      document.getElementById('filter-' + key).addEventListener('change', e => {
+        state[key] = e.target.value;
+        renderGrid();
+      });
+    });
+
+    document.getElementById('btn-reset-filters').addEventListener('click', () => {
+      state.search = '';
+      state.brand = 'all';
+      state.price = 'all';
+      state.fuel = 'all';
+      state.transmission = 'all';
+      ['brand', 'price', 'fuel', 'transmission'].forEach(k => {
+        document.getElementById('filter-' + k).value = 'all';
+      });
+      desktopSearch.value = '';
+      mobileSearch.value = '';
+      setCategoryFilter('all');
+    });
+
+    document.getElementById('btn-wishlist-nav').addEventListener('click', () => {
+      state.wishlistOnly = !state.wishlistOnly;
+      renderGrid();
+      document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.getElementById('btn-mobile-menu').addEventListener('click', () => {
+      const drawer = document.getElementById('mobile-nav-drawer');
+      drawer.classList.toggle('hidden');
+    });
+
+    // Compare Modal
+    function openCompareModal() {
+      const selected = CARS.filter(c => state.compare.has(c.id));
+      const body = document.getElementById('compare-modal-body');
+      if (selected.length === 0) {
+        body.innerHTML = `<p class="font-body text-body-md text-dark-on-surface-variant">Select up to 3 cars using "+ Compare" on any vehicle card.</p>`;
+      } else {
+        body.innerHTML = `
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-dark-outline-variant">
+                <th class="py-3 pr-4 font-label text-label-md text-dark-on-surface-variant">Specification</th>
+                ${selected.map(c => `<th class="py-3 px-4 font-headline text-title-md text-pure-white">${c.brand} ${c.model}</th>`).join('')}
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-dark-outline-variant font-body text-body-md">
+              <tr><td class="py-3 pr-4 text-dark-on-surface-variant">Price</td>${selected.map(c => `<td class="py-3 px-4 text-dark-primary font-title tabular-nums">${c.price}</td>`).join('')}</tr>
+              <tr><td class="py-3 pr-4 text-dark-on-surface-variant">Engine</td>${selected.map(c => `<td class="py-3 px-4 text-pure-white">${c.engine}</td>`).join('')}</tr>
+              <tr><td class="py-3 pr-4 text-dark-on-surface-variant">Fuel</td>${selected.map(c => `<td class="py-3 px-4 text-pure-white">${c.fuel}</td>`).join('')}</tr>
+              <tr><td class="py-3 pr-4 text-dark-on-surface-variant">Transmission</td>${selected.map(c => `<td class="py-3 px-4 text-pure-white">${c.transmission}</td>`).join('')}</tr>
+              <tr><td class="py-3 pr-4 text-dark-on-surface-variant">Mileage</td>${selected.map(c => `<td class="py-3 px-4 text-pure-white tabular-nums">${c.mileage}</td>`).join('')}</tr>
+              <tr><td class="py-3 pr-4 text-dark-on-surface-variant">Seating</td>${selected.map(c => `<td class="py-3 px-4 text-pure-white">${c.seating}</td>`).join('')}</tr>
+            </tbody>
+          </table>
+        `;
+      }
+      document.getElementById('compare-modal').classList.remove('hidden');
+    }
+
+    document.getElementById('btn-open-compare-modal').onclick = openCompareModal;
+    document.getElementById('btn-nav-compare').onclick = openCompareModal;
+    document.getElementById('btn-mobile-compare').onclick = openCompareModal;
+    document.getElementById('btn-close-compare').onclick = () => document.getElementById('compare-modal').classList.add('hidden');
+    document.getElementById('btn-clear-compare').onclick = () => {
+      state.compare.clear();
+      updateCounters();
+      renderGrid();
+    };
+
+    // Initial Render
+    updateCounters();
+    renderGrid();
+  </script>
+
+
+</body></html>

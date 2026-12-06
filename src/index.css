@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-gold: #D4AF37;
+  --color-pure-white: #FFFFFF;
+  --color-obsidian: #0E0E10;
+  --color-success: #4ADE80;
+  --color-on-success: #052E16;
+
+  --color-dark-primary: #F2CA50;
+  --color-dark-on-primary: #3C2F00;
+  --color-dark-primary-container: #D4AF37;
+  --color-dark-on-primary-container: #3C2F00;
+  --color-dark-secondary: #DAC58D;
+  --color-dark-on-secondary: #3C2F05;
+  --color-dark-secondary-container: #544519;
+  --color-dark-on-secondary-container: #F7E1A6;
+  --color-dark-tertiary: #BFCDFF;
+  --color-dark-on-tertiary: #082B72;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-background: #131315;
+  --color-dark-on-background: #E5E1E4;
+  --color-dark-surface: #131315;
+  --color-dark-surface-container-lowest: #0E0E10;
+  --color-dark-surface-container-low: #1B1B1D;
+  --color-dark-surface-container: #1F1F21;
+  --color-dark-surface-container-high: #2A2A2C;
+  --color-dark-surface-container-highest: #353437;
+  --color-dark-on-surface: #E5E1E4;
+  --color-dark-surface-variant: #4D4635;
+  --color-dark-on-surface-variant: #D0C5AF;
+  --color-dark-outline: #99907C;
+  --color-dark-outline-variant: #4D4635;
+
+  --font-display: "Playfair", Georgia, serif;
+  --font-headline: "Playfair", Georgia, serif;
+  --font-title: "Red Hat Text", system-ui, sans-serif;
+  --font-body: "Red Hat Text", system-ui, sans-serif;
+  --font-label: "Red Hat Text", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    background-color: #131315;
+    color: #E5E1E4;
+    font-family: "Red Hat Text", system-ui, sans-serif;
+  }
+
+  .material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+    user-select: none;
+  }
+
+  .text-display-lg { font-size: 56px; line-height: 62px; letter-spacing: -0.5px; font-weight: 700; }
+  .text-headline-lg { font-size: 36px; line-height: 44px; letter-spacing: -0.25px; font-weight: 600; }
+  .text-headline-lg-mobile { font-size: 26px; line-height: 32px; letter-spacing: 0px; font-weight: 600; }
+  .text-headline-md { font-size: 24px; line-height: 30px; letter-spacing: 0px; font-weight: 600; }
+  .text-title-lg { font-size: 20px; line-height: 28px; letter-spacing: 0px; font-weight: 600; }
+  .text-title-md { font-size: 16px; line-height: 24px; letter-spacing: 0.1px; font-weight: 600; }
+  .text-body-lg { font-size: 16px; line-height: 24px; letter-spacing: 0px; font-weight: 400; }
+  .text-body-md { font-size: 14px; line-height: 20px; letter-spacing: 0.1px; font-weight: 400; }
+  .text-body-sm { font-size: 12px; line-height: 16px; letter-spacing: 0.2px; font-weight: 400; }
+  .text-label-lg { font-size: 14px; line-height: 20px; letter-spacing: 0.25px; font-weight: 600; }
+  .text-label-md { font-size: 12px; line-height: 16px; letter-spacing: 0.4px; font-weight: 600; }
+  .text-label-sm { font-size: 11px; line-height: 14px; letter-spacing: 0.5px; font-weight: 500; }
+  .text-mono-md { font-size: 13px; line-height: 18px; letter-spacing: 0px; font-weight: 500; }
+}

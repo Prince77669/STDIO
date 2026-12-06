@@ -1,0 +1,6 @@
+{
+  "name": "CAR BAZAAR",
+  "description": "CAR BAZAAR — Online Car Marketplace for Certified Luxury, Sports, Electric & SUV Vehicles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
